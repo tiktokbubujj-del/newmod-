@@ -58,10 +58,10 @@ public class BjMods implements ClientModInitializer {
 
     public static void save() {
         Properties p = new Properties();
-        String[] keys = {"blur", "saturation", "distance", "ratio", "rx", "ry", "lx", "ly", "itemSize", "daltonism", "fps", "coords", "armor", "keys", "ram", "particles", "mobDistance"};
+        String[] names = {"blur", "saturation", "distance", "ratio", "rx", "ry", "lx", "ly", "itemSize", "daltonism", "fps", "coords", "armor", "keys", "ram", "particles", "mobDistance"};
         float[] vals = {blur, saturation, distance, ratio, rx, ry, lx, ly, itemSize, daltonism, fps ? 1 : 0,
                 coords ? 1 : 0, armor ? 1 : 0, keys ? 1 : 0, ram ? 1 : 0, particles, mobDistance};
-        for (int i = 0; i < keys.length; i++) p.setProperty(keys[i], "" + vals[i]);
+        for (int i = 0; i < names.length; i++) p.setProperty(names[i], "" + vals[i]);
         try (Writer w = Files.newBufferedWriter(FILE)) { p.store(w, "BJ Mods"); }
         catch (IOException ignored) { }
     }
