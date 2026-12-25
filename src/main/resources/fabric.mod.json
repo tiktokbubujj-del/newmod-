@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1, "id": "bjmods", "version": "1.0.0", "name": "BJ Mods",
+  "description": "Zaokraglony HUD, motion blur i occlusion culling.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.bj.mods.BjMods"] },
+  "mixins": ["bjmods.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16", "fabric-api": "*", "java": ">=21" }
+}

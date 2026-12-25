@@ -1,0 +1,5 @@
+{
+  "required": true, "package": "pl.bj.mods.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["EntityCullMixin", "BlockEntityCullMixin", "BlurMixin", "ViewMixin", "HandMixin", "ParticleMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
